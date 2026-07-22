@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# macOS
+.DS_Store
+
+# Derived data (regenerate with 02_propensity.py / 03_causal_forest.py).
+# The raw dataset (data/hillstrom_raw.csv) IS committed so the repo is
+# self-contained and does not depend on the source URL staying up.
+data/with_phat.csv
+data/uplift_test.csv
